@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Pure Pansarii | Organic Herbs</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+        <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-regular-rounded/css/uicons-regular-rounded.css'>
+       <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-bold-rounded/css/uicons-bold-rounded.css'>
+        <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-regular-straight/css/uicons-regular-straight.css'>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+ <header class="main-header">
+  <!-- Logo -->
+  <div class="logo">
+    <img src="images\logo.png" alt="Pansarii Logo" class="logo-img">
+    <h3>MADANI PANSAR</h3>
+  </div>
+
+  <!-- Navigation Links -->
+  <nav class="nav-links" id="navLinks">
+    <a href="#" class="active">Home</a>
+    <a href="#">Contact</a>
+
+    <!-- Categories Dropdown -->
+    <select class="category-select" onchange="goToCategory(this.value)">
+      <option value="">Select Category</option>
+      <option value="herbs.html">Herbs</option>
+      <option value="supplements.html">Supplements</option>
+      <option value="oils.html">Oils</option>
+      <option value="arqiyat.html">Arqiyat</option>
+      <option value="murabajat.html">Murabajat</option>
+      <option value="remedies.html">Remedies</option>
+      <option value="beauty_products.html">Beauty products</option>
+      <option value="others.html">Others</option>
+    </select>
+  </nav>
+
+  <!-- Contact / Call to Action -->
+  <div class="contact-us">
+    <a href="//wa.me/923705045780">Contact us</a>
+  </div>
+
+  <!-- Hamburger -->
+  <div class="menu-toggle" id="menuToggle">
+    <i class="fas fa-bars"></i>
+  </div>
+</header>
+
+<div class="news-bar">
+  <div class="news-track">
+    <span>🔥 New Arrival: Organic Kalonji Oil now in stock! &nbsp;&nbsp;&nbsp;</span>
+    <span>💚 100% Organic Herbs delivered to your doorstep. &nbsp;&nbsp;&nbsp;</span>
+    <span>🎁 Free shipping on orders above Rs. 2000! &nbsp;&nbsp;&nbsp;</span>
+    <span>🌿 Special discount on Moringa Powder this week! &nbsp;&nbsp;&nbsp;</span>
+  </div>
+</div>
+
+
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>100% Pure & Organic Herbs Delivered to Your Door.</h1>
+            <p>Experience the power of nature with handpicked herbs and premium spices from the heart of the market.</p>
+            <button class="btn btn-primary">Shop Best Sellers</button>
+        </div>
+        <div class="hero-image">
+            <img src="images\hero.png" alt="Organic Spices">
+        </div>
+    </section>
+<section class="trust-badges">
+    <div class="badge-item">
+        <div class="badge-icon">
+            <i class="fas fa-truck"></i>
+        </div>
+        <p>Free Shipping > Rs. 2000</p>
+    </div>
+    <div class="badge-item">
+        <div class="badge-icon">
+            <i class="fas fa-leaf"></i>
+        </div>
+        <p>100% Pure Organic</p>
+    </div>
+    <div class="badge-item">
+        <div class="badge-icon">
+            <i class="fas fa-hand-holding-usd"></i>
+        </div>
+        <p>Cash on Delivery</p>
+    </div>
+    <div class="badge-item">
+        <div class="badge-icon">
+            <i class="fas fa-undo"></i>
+        </div>
+        <p>Easy Returns</p>
+    </div>
+</section>
+
+    <section class="concerns">
+        <h2 class="section-title">Shop by Concern</h2>
+        <div class="concern-grid">
+            <div class="concern-card">
+                <i class="fas fa-seedling"></i>
+                <h3>Hair Care</h3>
+                <p>Oils & powders for strong hair.</p>
+            </div>
+            <div class="concern-card">
+                <i class="fas fa-weight"></i>
+                <h3>Weight Loss</h3>
+                <p>Natural herbs to manage weight.</p>
+            </div>
+            <div class="concern-card">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Immunity Boost</h3>
+                <p>Stay healthy with pure mixes.</p>
+            </div>
+            <div class="concern-card">
+                <i class="fas fa-spa"></i>
+                <h3>Skin Health</h3>
+                <p>Glow naturally with organic care.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="featured">
+        <h2 class="section-title" style="text-align: center;">Customer Favorites</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="images\image-14.png" alt="Kalonji Oil">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Almond Oil</h3>
+                    <span class="product-price">Rs. 850</span>
+                    <br>
+                    <button class="btn btn-primary btn-small">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="images\image-13.png" alt="Turmeric">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Alovera Cream</h3>
+                    <span class="product-price">Rs. 450</span>
+                    <br>
+                    <button class="btn btn-primary btn-small">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="images\image-4.png" alt="Chia Seeds">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Shilajeet</h3>
+                    <span class="product-price">Rs. 1200</span>
+                    <br>
+                    <button class="btn btn-primary btn-small">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="images\image-5.png" alt="Honey">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Almond Oil</h3>
+                    <span class="product-price">Rs. 1500</span>
+                    <br>
+                    <button class="btn btn-primary btn-small">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="top-products" id="shop">
+        <div class="section-header">
+            <h2>Top Selling Products</h2>
+            <p>Handpicked organic essentials for your health and kitchen.</p>
+        </div>
+
+        <div class="product-grid-12">
+
+            <div class="shop-card">
+                <div class="shop-img-container">
+                    <img src="images\image-1.png" alt="Kalonji Oil">
+                </div>
+                <div class="shop-details">
+                    <h3 class="shop-title">Organic Haldi</h3>
+                    <p class="shop-desc">Cold-pressed black seed oil known for boosting immunity and hair health.</p>
+                    <div class="shop-price">Rs. 850</div>
+                    <div class="btn-group">
+                        <button class="btn-cart"><i class="fas fa-shopping-cart"></i> Add</button>
+                        <button class="btn-buy">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="shop-card">
+                <div class="shop-img-container">
+                    <img src="images\image-2.png" alt="Turmeric Powder">
+                </div>
+                <div class="shop-details">
+                    <h3 class="shop-title">Ispaghol</h3>
+                    <p class="shop-desc">Farm-fresh turmeric powder with high curcumin content for cooking.</p>
+                    <div class="shop-price">Rs. 450</div>
+                    <div class="btn-group">
+                        <button class="btn-cart"><i class="fas fa-shopping-cart"></i> Add</button>
+                        <button class="btn-buy">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="shop-card">
+                <div class="shop-img-container">
+                    <img src="images\image-3.png" alt="Chia Seeds">
+                </div>
+                <div class="shop-details">
+                    <h3 class="shop-title">Slimming Green Tea</h3>
+                    <p class="shop-desc">Rich in Omega-3, perfect for weight loss and healthy smoothies.</p>
+                    <div class="shop-price">Rs. 1,200</div>
+                    <div class="btn-group">
+                        <button class="btn-cart"><i class="fas fa-shopping-cart"></i> Add</button>
+                        <button class="btn-buy">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="shop-card">
+                <div class="shop-img-container">
+                    <img src="images\image-13.png" alt="Wild Honey">
+                </div>
+                <div class="shop-details">
+                    <h3 class="shop-title">Alovera</h3>
+                    <p class="shop-desc">Unprocessed, raw honey gathered from deep forests. 100% pure.</p>
+                    <div class="shop-price">Rs. 1,500</div>
+                    <div class="btn-group">
+                        <button class="btn-cart"><i class="fas fa-shopping-cart"></i> Add</button>
+                        <button class="btn-buy">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="shop-card">
+                <div class="shop-img-container">
+                    <img src="images\image-15.png" alt="Moringa Powder">
+                </div>
+                <div class="shop-details">
+                    <h3 class="shop-title">Organic Moringa</h3>
+                    <p class="shop-desc">The miracle tree superfood. Great for energy and daily vitamins.</p>
+                    <div class="shop-price">Rs. 600</div>
+                    <div class="btn-group">
+                        <button class="btn-cart"><i class="fas fa-shopping-cart"></i> Add</button>
+                        <button class="btn-buy">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="shop-card">
+                <div class="shop-img-container">
+                    <img src="images\image-6.png" alt="Desi Ghee">
+                </div>
+               <div class="shop-details">
+                    <h3 class="shop-title">Pure Desi Ghee</h3>
+                    <p class="shop-desc">Made from grass-fed cow milk using the traditional Bilona method.</p>
+                    <div class="shop-price">Rs. 2,200</div>
+                    <div class="btn-group">
+                        <button class="btn-cart"><i class="fas fa-shopping-cart"></i> Add</button>
+                        <button class="btn-buy">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="shop-card">
+                <div class="shop-img-container">
+                    <img src="images\image-7.png" alt="Saffron">
+                </div>
+                <div class="shop-details">
+                    <h3 class="shop-title">Kashmiri Saffron</h3>
+                    <p class="shop-desc">Premium grade Zafran strands for exotic aroma and health benefits.</p>
+                    <div class="shop-price">Rs. 3,500</div>
+                    <div class="btn-group">
+                        <button class="btn-cart"><i class="fas fa-shopping-cart"></i> Add</button>
+                        <button class="btn-buy">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="shop-card">
+                <div class="shop-img-container">
+                    <img src="images\image-8.png" alt="Ispaghol Husk">
+                </div>
+                <div class="shop-details">
+                    <h3 class="shop-title">Wild Forest Honey</h3>
+                    <p class="shop-desc">High-quality Ispaghol for digestive health and gut relief.</p>
+                    <div class="shop-price">Rs. 350</div>
+                    <div class="btn-group">
+                        <button class="btn-cart"><i class="fas fa-shopping-cart"></i> Add</button>
+                        <button class="btn-buy">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="shop-card">
+                <div class="shop-img-container">
+                    <img src="images\image-9.png" alt="Pink Salt">
+                </div>
+                <div class="shop-details">
+                    <h3 class="shop-title">Himalayan Pink Salt</h3>
+                    <p class="shop-desc">Mineral-rich crushed salt, a healthier alternative to table salt.</p>
+                    <div class="shop-price">Rs. 150</div>
+                    <div class="btn-group">
+                        <button class="btn-cart"><i class="fas fa-shopping-cart"></i> Add</button>
+                        <button class="btn-buy">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="shop-card">
+                <div class="shop-img-container">
+                    <img src="images\image-10.png" alt="Almond Oil">
+                </div>
+                <div class="shop-details">
+                    <h3 class="shop-title">Psyllium Husk</h3>
+                    <p class="shop-desc">Roghan Badam for glowing skin and brain memory enhancement.</p>
+                    <div class="shop-price">Rs. 950</div>
+                    <div class="btn-group">
+                        <button class="btn-cart"><i class="fas fa-shopping-cart"></i> Add</button>
+                        <button class="btn-buy">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="shop-card">
+                <div class="shop-img-container">
+                    <img src="images\image-11.png" alt="Green Tea">
+                </div>
+                <div class="shop-details">
+                    <h3 class="shop-title">DATES</h3>
+                    <p class="shop-desc">A special blend of lemongrass and herbs for weight management.</p>
+                    <div class="shop-price">Rs. 300</div>
+                    <div class="btn-group">
+                        <button class="btn-cart"><i class="fas fa-shopping-cart"></i> Add</button>
+                        <button class="btn-buy">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="shop-card">
+                <div class="shop-img-container">
+                    <img src="images\image-12.png" alt="Shilajit">
+                </div>
+                <div class="shop-details">
+                    <h3 class="shop-title">Gold Grade Shilajit</h3>
+                    <p class="shop-desc">Potent natural resin for strength, stamina, and vitality.</p>
+                    <div class="shop-price">Rs. 2,500</div>
+                    <div class="btn-group">
+                        <button class="btn-cart"><i class="fas fa-shopping-cart"></i> Add</button>
+                        <button class="btn-buy">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <a href="https://wa.me/923705045780" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <footer class="footer">
+  <div class="footer-container">
+    <!-- Logo & About -->
+    <div class="footer-about">
+      <h3>The Pure Pansarii</h3>
+      <p>Premium organic herbs and spices delivered to your doorstep. 100% natural, handpicked, and trusted by our customers.</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#">Shop Herbs</a></li>
+        <li><a href="#">Concerns</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="footer-contact">
+      <h4>Contact Us</h4>
+      <p><i class="fi fi-rs-marker"></i>  123 Herbal Street, Lahore, Pakistan</p>
+      <p> <i class="fi fi-rr-phone-call"></i>  0370 5045780</p>
+      <p> <i class="fi fi-br-envelope"></i>  info@pansarii.com</p>
+       <a href="login.html" class="btn">Admin Access</a>
+
+    </div>
+
+    <!-- Social Links -->
+    <div class="footer-social">
+      <h4>Follow Us</h4>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/profile.php?id=61585181387765&mibextid=ZbWKwL" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="//wa.me/923705045780" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer Bottom -->
+  <div class="footer-bottom">
+    <p>&copy; 2026 The Pure Pansarii. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+    });
+
+function goToCategory(page) {
+    if (page) { // if a page is selected
+        window.location.href = page; // redirect to that HTML file
+    }
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Murabajat</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <!-- Footer icon CDN -->
+  <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-regular-rounded/css/uicons-regular-rounded.css'>
+  <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-bold-rounded/css/uicons-bold-rounded.css'>
+  <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-regular-straight/css/uicons-regular-straight.css'>
+  <link rel="stylesheet" href="/items.css">
+  <link rel="stylesheet" href="/style.css">
+    </head>
+<body>
+   <header class="main-header">
+  <!-- Logo -->
+  <div class="logo">
+    <img src="/logo.png" alt="Pansarii Logo" class="logo-img">
+    <h3>MADANI PANSAR</h3>
+  </div>
+
+  <!-- Navigation Links -->
+  <nav class="nav-links" id="navLinks">
+    <a href="index.html" class="active">Home</a>
+    <a href="#">Contact</a>
+
+    <!-- Categories Dropdown -->
+    <select class="category-select" onchange="goToCategory(this.value)">
+      <option value="">Select Category</option>
+      <option value="herbs.html">Herbs</option>
+      <option value="supplements.html">Supplements</option>
+      <option value="oils.html">Oils</option>
+      <option value="arqiyat.html">Arqiyat</option>
+      <option value="remedies.html">Remedies</option>
+      <option value="beauty_products.html">Beauty products</option>
+      <option value="others.html">Others</option>
+    </select>
+  </nav>
+
+  <!-- Contact / Call to Action -->
+  <div class="contact-us">
+    <a href="//wa.me/923705045780">Contact us</a>
+  </div>
+
+  <!-- Hamburger -->
+  <div class="menu-toggle" id="menuToggle">
+    <i class="fas fa-bars"></i>
+  </div>
+</header>  
+        
+
+<div class="product-grid" id="productContainer"></div>
+    <a href="https://wa.me/923705045780" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <footer class="footer">
+  <div class="footer-container">
+    <!-- Logo & About -->
+    <div class="footer-about">
+      <h3>The Pure Pansarii</h3>
+      <p>Premium organic herbs and spices delivered to your doorstep. 100% natural, handpicked, and trusted by our customers.</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Shop Herbs</a></li>
+        <li><a href="#">Concerns</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="footer-contact">
+      <h4>Contact Us</h4>
+      <p><i class="fi fi-rs-marker"></i>  123 Herbal Street, Lahore, Pakistan</p>
+      <p> <i class="fi fi-rr-phone-call"></i>  0370 5045780</p>
+      <p> <i class="fi fi-br-envelope"></i>  info@pansarii.com</p>
+    </div>
+
+    <!-- Social Links -->
+    <div class="footer-social">
+      <h4>Follow Us</h4>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/profile.php?id=61585181387765&mibextid=ZbWKwL" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="//wa.me/923705045780" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer Bottom -->
+  <div class="footer-bottom">
+    <p>&copy; 2026 The Pure Pansarii. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<script src="product.js"></script>
+
+<script>
+fetch("data/products.json?v=" + Date.now())
+  .then(res => res.json())
+  .then(products => {
+    const herbalProducts = products.filter(
+      p => Array.isArray(p.categories) && p.categories.includes("murabajat")
+    );
+    renderProducts(herbalProducts);
+  });
+
+  // WHATSAPP ICON
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+    });
+   // CATEGORIES
+function goToCategory(page) {
+    if (page) { // if a page is selected
+        window.location.href = page; // redirect to that HTML file
+    }
+}
+</script>
+    
+ <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" ></script>   
+</body>
+</html>
